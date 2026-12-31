@@ -7,6 +7,7 @@ Source of truth for this skill: the Norma ratio bible and the Norma formats cata
 - 1. Levels
 - 2. Status and confidence
 - 3. Fundamental constants
+- 3b. The α family (√6/2)
 - 4. Musical intervals
 - 5. Lucas and Fibonacci integers
 - 6. Poussin formats
@@ -69,8 +70,34 @@ Never force a ratio to make a layout look justified. A `speculative` entry never
 | √5 | 2.236 | root five | format |
 | δ = 1 + √2 | 2.414 | silver | surface, format |
 | 1/δ | 0.414 | silver | position |
-| α = √6/2 | 1.225 | observed family | observed only |
+| α = √6/2 = √3/√2 | 1.225 | alpha (major) | format, surface, scale step; bridges √2 and √3 |
+| 1/α = √(2/3) | 0.816 | alpha (major) | vertical format, position |
+| α² = 3:2 | 1.500 | alpha = musical fifth | exact: the even powers of α are the fifths |
 | π, π/φ, π/φ², πφ | 3.142, 1.942, 1.200, 5.083 | circle, circle-gold | radii, observed only |
+
+## 3b. The α family (√6/2)
+
+A major family in its own right, not an observation. Its relations are exact:
+
+- **Root rectangles:** α = √3/√2, the ratio between a √3 rectangle and a √2 rectangle of the same short side; α also equals √6/2, half of √6 (Bosshard #20).
+- **Solid geometry:** in a cube, space diagonal / face diagonal = √3/√2 = α.
+- **Music:** α = √(3/2) is the geometric mean of 1 and the fifth: it splits the perfect fifth into two equal steps. Its powers interleave the fifths:
+
+| n | αⁿ | Reading |
+| --: | --: | --- |
+| 0 | 1.000 | unison |
+| 1 | 1.225 | half fifth (√6/2) |
+| 2 | 1.500 | fifth 3:2 (exact) |
+| 3 | 1.837 | fifth × α (3√6/4) |
+| 4 | 2.250 | two fifths 9:4 (exact) |
+| 5 | 2.756 | 9√6/8 |
+| 6 | 3.375 | three fifths 27:8 (exact) |
+
+- **Use:** formats and surfaces that must sit between √2 and √3; a double-stranded scale whose even steps are fifths (type, spacing, building heights); a secondary family next to √2 or √3, since α = √3/√2 links them exactly. Downward: 1/α = 0.816, 1/α² = 2/3.
+- **Surface presets:** 1:α:α² = 2:√6:3 (1 : 1.225 : 1.5).
+- Watch the collision with 2/φ (1.236, +0.9 %) and 5:4 (1.25, +2.1 %): name the construction you actually used.
+
+Status: `derived_known`, confidence `exact` for every relation above. Promoted from "observed only" to a major family by the skill's owner (9 October 2026).
 
 ## 4. Musical intervals
 
@@ -148,7 +175,7 @@ The 24 regular rectangles of the Bosshard plate (Norma IDs `bosshard-01` … `bo
 | 5 | 1.236 | 2/φ | 17 | 2.236 | √5 |
 | 6 | 1.25 | 5:4 | 18 | 2.309 | 4/√3 |
 | 7 | 1.333 | 4:3 | 19 | 2.414 | 1 + √2 (silver) |
-| 8 | 1.376 | ≈ tan 54° (pentagon), approximate | 20 | 2.449 | √6 |
+| 8 | 1.376 | ≈ tan 54° (pentagon), approximate | 20 | 2.449 | √6 = 2α |
 | 9 | 1.414 | √2 | 21 | 2.5 | 5:2 |
 | 10 | 1.454 | — | 22 | 2.646 | √7 |
 | 11 | 1.5 | 3:2 | 23 | 2.828 | 2√2 |
@@ -156,7 +183,7 @@ The 24 regular rectangles of the Bosshard plate (Norma IDs `bosshard-01` … `bo
 
 ## 8. Surface presets A:B:C
 
-Convert with `A% = A / (A+B+C)`. Families present in Norma: balanced (1:1:1, 2:3:3, 3:4:4, 4:5:6), arithmetic (1:2:3, 2:3:4, 3:4:5, 4:5:6), Fibonacci (2:3:5, 3:5:8, 5:8:13, 8:13:21), golden (1:φ:φ², φ:φ²:φ³, 1:φ²:φ³), golden squared (1:φ²:φ⁴, φ²:φ³:φ⁴, 1:(1+φ):(1+φ)²), root two (1:√2:2, 1:2:2√2, √2:2:2√2), silver (1:δ:δ², δ:δ²:δ³, 1:2:δ²), geometric (1:2:4, 1:3:9, 2:4:8, 3:6:9), musical (2:3:4, 3:4:5, 4:5:6, 8:9:12), experimental (1:4:7, 2:5:11, 5:7:12, 7:11:18). Not all are harmonic in a strict sense; some are arithmetic or art-directional.
+Convert with `A% = A / (A+B+C)`. Families present in Norma: balanced (1:1:1, 2:3:3, 3:4:4, 4:5:6), arithmetic (1:2:3, 2:3:4, 3:4:5, 4:5:6), Fibonacci (2:3:5, 3:5:8, 5:8:13, 8:13:21), golden (1:φ:φ², φ:φ²:φ³, 1:φ²:φ³), golden squared (1:φ²:φ⁴, φ²:φ³:φ⁴, 1:(1+φ):(1+φ)²), root two (1:√2:2, 1:2:2√2, √2:2:2√2), root three (3:√3:1), alpha (1:α:α² = 2:√6:3, 1:α²:α⁴ = 4:6:9), silver (1:δ:δ², δ:δ²:δ³, 1:2:δ²), geometric (1:2:4, 1:3:9, 2:4:8, 3:6:9), musical (2:3:4, 3:4:5, 4:5:6, 8:9:12), experimental (1:4:7, 2:5:11, 5:7:12, 7:11:18). Not all are harmonic in a strict sense; some are arithmetic or art-directional.
 
 ## 9. Position tokens
 
@@ -177,11 +204,10 @@ A token can be cartesian (fraction of an axis) or perimetric (fraction of the fr
 
 ## 10. Angles
 
-Common harmonic angles: 30°, 36° and 72° (pentagon, golden), 45°, 54°, 60° (equilateral), 90°. The diagonal of a φ rectangle makes ≈ 31.7° with the long side; of a √2 rectangle ≈ 35.3°; of a 3:2 rectangle ≈ 33.7°.
+Common harmonic angles: 30°, 36° and 72° (pentagon, golden), 45°, 54°, 60° (equilateral), 90°, their obtuse pairs (108°, 120°, 126°, 135°, 144°, 150°), and the golden angle 137.5°. Origins and named crossings: [constructions.md](constructions.md), section 3. The diagonal of a φ rectangle makes ≈ 31.7° with the long side; of a √2 rectangle ≈ 35.3°; of a 3:2 rectangle ≈ 33.7°.
 
 ## 11. Collisions and caution
 
 - Close constants collide: 1.25 (5:4) vs 1.236 (2/φ) vs 1.225 (√6/2); 1.333 (4:3) vs 1.309 (φ²/2); 1.6 (8:5) vs 1.618 (φ) vs 1.667 (5:3). State the deviation and keep the simplest reading that the construction supports.
 - Rounding to screen points can move a value across a collision; report the rendered ratio, not the intended one.
 - Perception studies do not support a universal preference for φ. Use ratios for coherence and repeatability, not as proof of beauty.
-

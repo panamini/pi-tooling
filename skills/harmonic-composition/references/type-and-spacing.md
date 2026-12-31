@@ -83,4 +83,3 @@ Report the deviation `|actual − target| / target`. Under 1 % is strong; 1–3 
 | 74 | hero clock |
 
 Philosophy: 18 divisions govern position; 5:4 and 4:3 (read precisely as φ²/2 for 17:13) govern strong typographic relations; 13/15/17 govern daily legibility; 11 is an exception; 2/3/4/5 govern micro-spacing. One harmonic idea does not have to rule every level.
-

@@ -69,6 +69,7 @@ Place with `GeometryReader` or a custom `Layout`; keep safe areas and the larges
 
 ## 4. Verification
 
+0. On the web, measure first: evaluate `scripts/collect.js` in the page, save the result, then run `python3 scripts/audit.py measurements.json --family <chosen>` (or `--ratio 2:3:5`). It reports the share of gaps in one spacing set (aim for 95%), type sizes too close to tell apart (under 1.12), and how far each main cut is from the chosen proportion, in pixels. Details in [web.md](web.md). It reads padding and flex or grid gaps, not margins, and it ignores canvas and SVG.
 1. Capture the rendered screen at fixed fixtures (time, data, locale).
 2. Overlay guides and measure each token's rendered position and each type pair's rendered ratio.
 3. Fill a deviation table: token · target · measured · deviation % · status.
@@ -102,4 +103,3 @@ Place with `GeometryReader` or a custom `Layout`; keep safe areas and the larges
 - Ignoring Dynamic Type: a perfect grid at default size that breaks at the largest size is not a system.
 - Sub-pixel tokens: always round to whole points or device pixels and report the rendered value.
 - Golden-ratio mysticism in product copy or design rationale.
-

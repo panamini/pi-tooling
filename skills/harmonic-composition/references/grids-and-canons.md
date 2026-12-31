@@ -41,7 +41,7 @@ On screens, use the line interval (for example a 4 pt baseline with 8 pt multipl
 ## 4. Rabatment and armatures
 
 - **Rabatment:** fold the short side onto the long side to inscribe a square at each end; the square's inner edge is a natural division line.
-- **Harmonic armature of the rectangle:** both diagonals, the four reciprocals, the midlines, and the rabatment lines. Their intersections give a small, reusable set of anchors.
+- **Harmonic armature of the rectangle:** 14 lines: both diagonals, 8 lines from the corners to the middles of the far sides, and 4 lines joining the middles. It works in any frame. Reciprocals and rabatment depend on the format: see [constructions.md](constructions.md), section 5.
 - Norma keeps armatures (geometry generators) separate from ratio packs and frame formats; keep that separation when documenting a layout.
 
 ## 5. Modulor
@@ -71,4 +71,3 @@ Le Corbusier's Modulor uses two φ series based on human height (red: … 27, 43
 | Instrument, HUD, scientific | integer golden grid (Lucas or Fibonacci count) with one rational midpoint |
 | Posters, covers | root or golden armature, rabatment lines |
 | Responsive web | fluid columns plus a fixed vertical rhythm; harmonic positions only for hero sections |
-

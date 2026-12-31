@@ -52,7 +52,7 @@ Memory skills/tools are intentionally provided by `git:github.com/VandeeFeng/pi-
   - `auto-nudge` (`/nudge` workflow hints)
   - `personality-skins` (`/skin` behavior profiles)
   - `progressive-disclosure` (UX guidance for layered workflows)
-  - `harmonic-composition` (Norma’s proportional layout and verification workflow; PolyForm Noncommercial)
+  - `harmonic-composition` (Norma’s proportions, geometric constructions, Gestalt grouping, and page verification; PolyForm Noncommercial)
   - `changeset` (safe repository change contracts, implementation, verification, review, and PR gates)
   - `review-changeset` (local read-only high-signal PR/diff/worktree review)
 - Extensions:
