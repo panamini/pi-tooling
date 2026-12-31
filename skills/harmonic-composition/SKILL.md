@@ -1,6 +1,6 @@
 ---
 name: harmonic-composition
-description: Compose interfaces, pages, HUDs, and frames with harmonic proportions — formats, modular and Lucas/Fibonacci grids, position tokens, type scales, and spacing derived from φ, root rectangles, musical intervals, Poussin and Bosshard formats, classical page canons, geometric constructions (parallel, perpendicular, crossed, V and radiant cuts, reciprocals, armatures) and Gestalt grouping. Use for frontend or native UI layout (HTML/CSS, SwiftUI, UIKit), typographic scales, grid systems, poster or editorial formats, auditing an existing layout's proportions, reading or correcting the composition of a photo, painting, shot or object, generating compositions or repeats from one ratio, or documenting why a layout is built the way it is. Do not use for pure color or brand-voice work, for imposing a ratio against legibility or platform rules, or for numerology claims about beauty.
+description: Compose interfaces, pages, HUDs, and frames with harmonic proportions — formats, modular and Lucas/Fibonacci grids, position tokens, type scales, and spacing derived from φ, root rectangles, musical intervals, Poussin and Bosshard formats, classical page canons, geometric constructions (parallel, perpendicular, crossed, V and radiant cuts, reciprocals, armatures) and Gestalt grouping. Use for frontend or native UI layout (HTML/CSS, SwiftUI, UIKit), typographic scales, grid systems, poster, editorial, film or video formats, composing motion design, vector animation and shots, auditing an existing layout's proportions, reading or correcting the composition of a photo, painting, shot or object, generating compositions or repeats from one ratio, or documenting why a layout is built the way it is. Do not use for pure color or brand-voice work, for imposing a ratio against legibility or platform rules, or for numerology claims about beauty.
 ---
 
 # Harmonic Composition
@@ -18,6 +18,7 @@ Respond in the user's language. Keep ratio names, tokens, and code identifiers u
 - Type scales and spacing (modular scales, double-stranded scales, platform text styles, baseline, figures): [references/type-and-spacing.md](references/type-and-spacing.md)
 - Implementation and verification (CSS, SwiftUI, guides overlay, tolerance checks, worked SOLAR example): [references/recipes.md](references/recipes.md)
 - Building and checking a web page on a chosen proportion (thirds, golden, √2): any ratio of two or three parts, columns, breakpoints, images, type: [references/web.md](references/web.md)
+- Film and video formats, safe areas, composing movement, motion design (easing, cascades, moving cuts, loops), vector video made with code: [references/video.md](references/video.md)
 - Reading a photo or artwork without false matches, correcting a painting or photo, one ratio driving several systems, sheets for painters, seamless repeats: [references/reading-and-making.md](references/reading-and-making.md)
 
 Do not load every reference by default.
@@ -38,7 +39,7 @@ Do not load every reference by default.
 
 ## Workflow
 
-1. **Frame:** identify the real frame (device viewport and safe areas, card, poster format). Record its ratio and orientation.
+1. **Frame:** identify the real frame (device viewport and safe areas, card, poster, film or video format). Record its ratio and orientation.
 2. **Family:** choose the governing family from the content's character (calm and classical → 3:2, √2, golden; bridging √2 and √3, or stepping by half fifths → α = √6/2; dense and rational → 4:3, 5:4 modules; instrument or scientific → golden positions on an integer grid).
 3. **Construction:** choose how the frame is cut. For three areas, run `scripts/cuts.py <ratio> --frame <w>x<h> --svg sheet.svg`, look at the sheet, and keep one.
 4. **Positions:** pick a module count and the few position tokens the layout needs (for example 2, 4, 7, 11 of 18). Assign each token a role.

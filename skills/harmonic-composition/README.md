@@ -10,6 +10,7 @@ It gives Codex, Claude Code, and other Agent Skills-compatible tools a practical
 - deriving positions, grids, type scales, and spacing tokens;
 - separating exact, strong, approximate, and speculative readings;
 - building web pages on any ratio, and measuring in the browser that they follow it;
+- film and video formats, motion design, and vector video (new, to test and improve);
 - reading or correcting a photo or a painting without false matches;
 - verifying the rendered result for legibility and platform constraints.
 
